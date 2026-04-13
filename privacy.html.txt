@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Security - Privacy Policy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.8;
+      background: #0f1115;
+      color: #f5f5f5;
+    }
+    a { color: #7c9cff; }
+    .card {
+      background: #171a21;
+      padding: 24px;
+      border-radius: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Prime Security Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> 2026-04-13</p>
+
+    <p>This Privacy Policy explains how Prime Security ("the Bot") may collect, use, and protect limited information necessary to operate on Discord.</p>
+
+    <h2>1. Information We May Collect</h2>
+    <p>Prime Security may collect limited technical and operational data such as server IDs, channel IDs, role IDs, user IDs, moderation log data, configuration settings, and command usage data.</p>
+
+    <h2>2. How We Use Information</h2>
+    <p>We use collected data only to provide protection and moderation features, store server settings, improve reliability, and maintain the security of the Bot.</p>
+
+    <h2>3. Data Sharing</h2>
+    <p>We do not sell personal data. We may share data only when required by law or when necessary to operate hosting and infrastructure services.</p>
+
+    <h2>4. Data Retention</h2>
+    <p>We retain data only as long as necessary to operate Prime Security and provide its features.</p>
+
+    <h2>5. Data Security</h2>
+    <p>We take reasonable steps to protect stored information, but no system can be guaranteed to be completely secure.</p>
+
+    <h2>6. User and Server Controls</h2>
+    <p>Server owners may remove Prime Security from their server at any time. Where applicable, users or server administrators may request deletion of stored data.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Prime Security is not intended for use in violation of Discord's minimum age requirements.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Continued use of the Bot means you accept the updated policy.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy-related questions, contact the bot owner through your support server or the official bot contact method.</p>
+
+    <p><a href="index.html">Back to Home</a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Security - Terms of Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.8;
+      background: #0f1115;
+      color: #f5f5f5;
+    }
+    a { color: #7c9cff; }
+    .card {
+      background: #171a21;
+      padding: 24px;
+      border-radius: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Prime Security Terms of Service</h1>
+    <p><strong>Effective Date:</strong> 2026-04-13</p>
+
+    <p>Welcome to Prime Security. By inviting, accessing, or using Prime Security ("the Bot"), you agree to these Terms of Service.</p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By using Prime Security, you confirm that you have read, understood, and agreed to these Terms.</p>
+
+    <h2>2. Description of Service</h2>
+    <p>Prime Security is a Discord security and moderation bot designed to help server owners and administrators protect and manage their communities.</p>
+
+    <h2>3. Proper Use</h2>
+    <p>You agree not to use Prime Security for harassment, abuse, threats, spam, malicious automation, illegal activity, or violating Discord's Terms of Service or Community Guidelines.</p>
+
+    <h2>4. Server Responsibility</h2>
+    <p>Server owners and administrators are responsible for how they configure and use Prime Security in their servers.</p>
+
+    <h2>5. Availability</h2>
+    <p>Prime Security is provided on an "as is" and "as available" basis. We do not guarantee uninterrupted service or permanent availability of any feature.</p>
+
+    <h2>6. Changes to the Service</h2>
+    <p>We may update, modify, suspend, or discontinue any part of Prime Security at any time, with or without notice.</p>
+
+    <h2>7. Termination</h2>
+    <p>We reserve the right to limit, suspend, or block access to Prime Security for any server or user that abuses the service or violates these Terms.</p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>To the fullest extent permitted by law, Prime Security and its operators shall not be liable for any indirect or consequential damages arising from the use of the Bot.</p>
+
+    <h2>9. Privacy</h2>
+    <p>Your use of Prime Security is also governed by our Privacy Policy.</p>
+
+    <h2>10. Contact</h2>
+    <p>For questions about these Terms, contact the bot owner through your support server or the official bot contact method.</p>
+
+    <p><a href="index.html">Back to Home</a></p>
+  </div>
+</body>
+</html>
